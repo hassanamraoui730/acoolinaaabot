@@ -1,0 +1,4 @@
+{
+  "build": { "provider": "python" },
+  "deploy": { "startCommand": "python bot.py" }
+}

@@ -1,0 +1,17 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+
+# Alina-facing assets, not part of the bot
+screenshots/
+alina_message.html
+Message for Alina.html
+*.pdf
+
+# Editor / tool config
+.claude/
+.idea/
+.vscode/
